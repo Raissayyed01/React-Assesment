@@ -25,6 +25,7 @@ Build settings used:
 Build settings used:
 - Build command: `npm run build`
 - Publish folder: `dist`
+- Environment variable: `NPM_FLAGS=--include=dev`
 
 ## Local verification before deploy
 
